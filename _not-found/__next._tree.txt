@@ -1,0 +1,8 @@
+:HL["/tacuera/_next/static/chunks/240tqd7ac2ce5.css","style"]
+:HL["/tacuera/_next/static/chunks/0q0pt_d1e20rd.css","style"]
+:HL["/tacuera/_next/static/chunks/1hoa_f_ad0vbf.css","style"]
+:HL["/tacuera/_next/static/chunks/0k70j3q78xjpg.css","style"]
+:HL["/tacuera/_next/static/chunks/0--vevtsa5052.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"fn6PNpxLt2VehityO7swn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

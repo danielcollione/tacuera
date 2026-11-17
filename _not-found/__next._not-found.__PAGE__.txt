@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/tacuera/_next/static/chunks/1ua2kfq9s-me6.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+13:I[27201,["$2"],"IconMark"]
+:HL["/tacuera/_next/static/chunks/240tqd7ac2ce5.css","style"]
+:HL["/tacuera/_next/static/chunks/0q0pt_d1e20rd.css","style"]
+:HL["/tacuera/_next/static/chunks/1hoa_f_ad0vbf.css","style"]
+:HL["/tacuera/_next/static/chunks/0k70j3q78xjpg.css","style"]
+:HL["/tacuera/_next/static/chunks/0--vevtsa5052.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tacuera/_next/static/chunks/240tqd7ac2ce5.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/tacuera/_next/static/chunks/0q0pt_d1e20rd.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/tacuera/_next/static/chunks/1hoa_f_ad0vbf.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/tacuera/_next/static/chunks/0k70j3q78xjpg.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/tacuera/_next/static/chunks/0--vevtsa5052.css","precedence":"next"}],["$","script","script-0",{"src":"/tacuera/_next/static/chunks/1ua2kfq9s-me6.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"-WXIRa_variable _6PrezG_variable _5Q41mW_variable ffXTDG_variable","children":[["$","head",null,{"children":["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--cor-fundo:#120d0a;--fundo-rgb:18 13 10;--cor-fundo-2:#1d1511;--cor-claro:#f3e7d3;--cor-claro-2:#b8a68e;--cor-realce:#e5702a;--cor-destaque:#f2a93b;--destaque-rgb:242 169 59;--fonte-italico:var(--fonte-pincel);--grafico-papel:#e5702a;--fb-noite:#120d0a;--fb-noite-2:#1d1511;--fb-tijolo:#6e2617;--fb-creme:#f3e7d3;--fb-creme-2:#e8d9c0;--fb-tinta:#1e1510;--fb-tinta-2:#6b5a4a;--fb-laranja:#e5702a;--fb-ambar:#f2a93b;--fb-lupulo:#9cb04a}"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#120d0a"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tacuerá Cervejaria · Chope direto da fábrica"}],["$","meta","1",{"name":"description","content":"Demonstração de site para cervejaria, com marca fictícia: chopes, Bar da Fábrica com reserva de mesa, eventos, loja e chope em barril."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/tacuera/clientes/tacuera/icon.svg"}],["$","$L13","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$6"}},"a":"$@15","u":"$@16","b":"fn6PNpxLt2VehityO7swn"}
+d:null
+6:300
+16:true
+6:C
+15:0
+8:"$undefined"
+5:"$undefined"
+14:"$undefined"
+e:"$undefined"
