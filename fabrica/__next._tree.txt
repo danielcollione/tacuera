@@ -7,4 +7,4 @@
 :HL["/tacuera/_next/static/media/bbbeb3eb1c763348-s.p.3pbn4y-3_un3d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"pagina","t":"c","k":"fabrica","s":["pacotes","painel"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"PMKngQITj1H4anpb3aVSf","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"IP8mfqTOnrnBqn7m6Iw-B","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
